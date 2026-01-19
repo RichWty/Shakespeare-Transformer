@@ -4,6 +4,9 @@ from torch.utils.data import Dataset
 from sklearn.model_selection import train_test_split
 
 def load_and_split_data(file_path, test_size = .15):
+    """
+    This function is splitting each line, so the Model will see on line at the time.
+    """
     df = pd.read_csv(file_path)
 
     df = df.dropna(subset=['PlayerLine', 'Player'])
