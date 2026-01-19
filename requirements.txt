@@ -1,0 +1,8 @@
+torch>=2.0.0
+pandas
+numpy
+nltk
+rouge-score
+transformers
+scikit-learn
+tqdm

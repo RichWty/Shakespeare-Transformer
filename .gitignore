@@ -1,0 +1,16 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+
+# Checkpoints & Models (Too large for standard Git)
+checkpoints/large_char_model_ep5.pt
+checkpoints/large_subword_model_ep20.pt
+checkpoints/small_char_model_ep5.pt
+checkpoints/slakk_subword_model_ep5.pt
+
+# System
+.DS_Store
+
+# Virtual Env
+venv/
+.env
